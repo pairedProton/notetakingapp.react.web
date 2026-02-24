@@ -1,0 +1,6 @@
+@import "tailwindcss";
+
+.note:hover:not(:has(button:hover)) {
+    background-color: #27272a;
+    /* zinc-800 */
+}
